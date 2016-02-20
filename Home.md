@@ -1,0 +1,7 @@
+#Resources:
+* http://visjs.org/network_examples.html (alternative graph visualisation)
+* http://www.graphviz.org/Gallery.php (Very good but site often down, at time of writing)
+* Graphviz C code: https://github.com/ellson/graphviz
+* Editor with server side rendering in python: https://github.com/jrfonseca/xdot.py
+* Prettydot - a version, without an editor, using D3 to display trees with collapsible branches: https://github.com/Chetic/prettydot
+* Bunch of useful links: http://stackoverflow.com/questions/6344318/pure-javascript-graphviz-equivalent
