@@ -8,5 +8,6 @@
 
 #Wishlist:
 * Support a JSON equivalent of dot files.
+* More complete support for the dotfile standard.  The library I'm using seems to have partial support.  All help -> that library.
 * Editor buttons for creating standard nodes.
 * Embed links and dynamic status data in the graph - edges as well as nodes.
